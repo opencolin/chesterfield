@@ -1,0 +1,29 @@
+.gitignore
+  s_a424de18553ede::t_b930eacfc5cae4 1
+index.html
+  s_1742388eff2655::t_923ccd2c5f9ed8 1-466
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dcfc25f63785caaafa3927f25df8d34a2248b0f4",
+  "prompts": {},
+  "sessions": {
+    "s_1742388eff2655": {
+      "agent_id": {
+        "tool": "devin",
+        "id": "s_1742388eff2655",
+        "model": "unknown"
+      },
+      "human_author": "opencolin <colin@lowenberg.org>"
+    },
+    "s_a424de18553ede": {
+      "agent_id": {
+        "tool": "windsurf",
+        "id": "satisfying-consonant",
+        "model": "unknown"
+      },
+      "human_author": "opencolin <colin@lowenberg.org>"
+    }
+  }
+}
