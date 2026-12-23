@@ -1,0 +1,20 @@
+index.html
+  s_a424de18553ede::t_6b52320d1ee955 63-64,70
+  s_a424de18553ede::t_6b41bf5ea50074 122-124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c07eeae23455bd4f86fed5584d58777f287546c4",
+  "prompts": {},
+  "sessions": {
+    "s_a424de18553ede": {
+      "agent_id": {
+        "tool": "windsurf",
+        "id": "satisfying-consonant",
+        "model": "unknown"
+      },
+      "human_author": "opencolin <colin@lowenberg.org>"
+    }
+  }
+}
