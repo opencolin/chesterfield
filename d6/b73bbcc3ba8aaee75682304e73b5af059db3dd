@@ -1,0 +1,19 @@
+index.html
+  s_a424de18553ede::t_f6acd287d23ec8 392-393
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d6b73bbcc3ba8aaee75682304e73b5af059db3dd",
+  "prompts": {},
+  "sessions": {
+    "s_a424de18553ede": {
+      "agent_id": {
+        "tool": "windsurf",
+        "id": "satisfying-consonant",
+        "model": "unknown"
+      },
+      "human_author": "opencolin <colin@lowenberg.org>"
+    }
+  }
+}
