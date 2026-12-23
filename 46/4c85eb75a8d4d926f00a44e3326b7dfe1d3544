@@ -1,0 +1,22 @@
+index.html
+  s_a424de18553ede::t_9b776133f651b9 354
+  s_a424de18553ede::t_de82183307d728 391,394
+.gitignore
+  s_a424de18553ede::t_933bd2896fd28a 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "464c85eb75a8d4d926f00a44e3326b7dfe1d3544",
+  "prompts": {},
+  "sessions": {
+    "s_a424de18553ede": {
+      "agent_id": {
+        "tool": "windsurf",
+        "id": "satisfying-consonant",
+        "model": "unknown"
+      },
+      "human_author": "opencolin <colin@lowenberg.org>"
+    }
+  }
+}
